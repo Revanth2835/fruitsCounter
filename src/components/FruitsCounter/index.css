@@ -1,0 +1,88 @@
+/* Write your CSS here */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.fruits-main-container {
+  background-color: #ffd569;
+  background-size: cover;
+  height: 100vh;
+  /* /* text-align: center; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mian-heading {
+  color: #0c203c;
+  font-size: 36px;
+  font-family: 'Roboto';
+}
+span {
+  color: pink;
+}
+.fruits-white-card-container {
+  background-color: #ffffff;
+  /* margin: 20px; */
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  width: 90%;
+  height: 90%;
+  max-width: 900px;
+  align-items: center;
+}
+.fruits-sub-card-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 20px;
+}
+.mango-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 10px;
+}
+.image {
+  height: 300px;
+  width: 300px;
+}
+.button {
+  background-color: #007bff;
+  width: 130px;
+  height: 36px;
+  border-width: 0px;
+  text-align: center;
+  border-radius: 5px;
+  color: #ffffff;
+}
+
+@media (max-width: 650px) {
+  .fruits-white-card-container {
+    padding: 20px;
+  }
+  .fruits-white-card-container h1 {
+    font-size: 26px;
+  }
+  .fruits-sub-card-container {
+    flex-direction: column;
+    width: 100%;
+  }
+  .mango-card {
+    width: 100%;
+    margin: 20px 0px;
+  }
+  .image {
+    height: 200px;
+    width: 150px;
+  }
+}
